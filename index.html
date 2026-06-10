@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Baraa Mousa">
+
+    <title>Personal CV - Baraa</title>
+
+    <style>
+        /*  Reset (Universal Selector) */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /*  Body Styling */
+        body {
+            font-family: Arial, sans-serif;
+
+            background: linear-gradient(to right, #fffeff, #e5eaf8);
+
+            color: #222;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .cv {
+
+
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+        }
+
+
+
+        /*  Headings */
+        h1 {
+            text-align: center;
+            color: #195c7b;
+            margin-bottom: 10px;
+        }
+
+        h2,
+        h3 {
+            color: #1a1a2e;
+            margin-top: 20px;
+            border-left: 5px solid #4c90af;
+            padding-left: 10px;
+        }
+
+        /*  Paragraph */
+        p {
+            margin-top: 10px;
+            font-size: 15px;
+        }
+
+        /*  Image Styling  */
+        img {
+            border-radius: 50%;
+            box-shadow: 0 4px 15px rgba(244, 30, 105, 0.2);
+            background: rgba(218, 186, 210, 0.2);
+            padding: 5px;
+        }
+
+
+        /*  Links (Pseudo-class)  */
+        a {
+            color: #317bb7;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #4caf50;
+            text-decoration: underline;
+        }
+
+        /* List Styling  */
+        ul,
+        ol {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        /* ===== 8. Table Styling ===== */
+        table {
+            width: 100%;
+            margin-top: 10px;
+            border-collapse: collapse;
+            box-shadow: 0 3px 10px rgba(190, 23, 23, 0.1);
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #154e6c;
+            color: white;
+        }
+
+        /* Horizontal Line */
+        hr {
+            margin: 20px 0;
+            border: none;
+            height: 2px;
+            background: #ddd;
+        }
+
+        /* ===== 10. Box Example (Skills Sections) ===== */
+        h3 {
+            background: #f0f0f0;
+            padding: 8px;
+            border-radius: 5px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Curriculum Vitae</h1>
+    <h2>About Me</h2>
+
+    <p>
+        I am Baraa, a third-year student of Smart Systems and Computer Engineering.
+        I am passionate about Data Science and Artificial Intelligence.
+        I am constantly working on improving my skills in programming,
+        data analysis, and machine learning concepts.
+        I enjoy learning new technologies and applying them in small projects
+        to gain practical experience in AI and data-driven problem solving.
+    </p>
+    <hr>
+    <h2>Personal Information</h2>
+    <!-- Image -->
+    <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBw8PDw8PDQ8PDQ8PDw0PDxAQDQ8PEA8PFREWFxURFRUYHSggGBolHRUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDQ0OFQ8PFSsfFxk3Li0rNC4rLS0rKystNy0tKy0rKystKysrNSstLS0tLS0rLTctLTQrLSs3LSsrKysrLf/AABEIAOEA4QMBIgACEQEDEQH/xAAbAAEAAgMBAQAAAAAAAAAAAAAAAQUCAwQGB//EADcQAAIBAgQEBAQEBQUBAAAAAAABAgMRBAUhMRJRYXEyQYHBEyKRoUJSctEGFIKSsUNTYvDxI//EABoBAQEBAQEBAQAAAAAAAAAAAAABAgMGBAX/xAAfEQEBAAICAwEBAQAAAAAAAAAAAQIRAyEEEjETQSL/2gAMAwEAAhEDEQA/APuIAAAAAAAAIbODF5nCGkfnl08K7sCwOWvjqcN5XfJalHXxtSfilZclojQXSbW9TN/yxXeT9jmlmNR/it+lWOFMm4HRLESf4pf3M1SqPm33bMHIi5Rmpvm/qzZCvL80v7maLi4HdHHVFtJ+upuhm0l4oxkunysrLi5Be0c0pve8H1R2xmmrp3R5QzpVpw1hJr3Gh6oFPhs38qq/qX7FpSqRkrxaa5pkVsAAAAAAAAAAAAAAAANOJxEaavJ25LzfY047GxpLnJ7L3KCtWlOTlJ3YHRi8wnU08Mfyrf1ZyEEmkAAAACAAEASAAAuAAJIAA2UMROm7wdvun6GuwA9BgswjU0fyz5c+x23PJcv+tFvl2ZXtGpvspezM6VbghMkAAAAAAAAAcmPxipR5yfhXubcViFTi5P0XN8jzVeq5ycpbt/YQRUm5O8ndvdmIJNIgIAAAAAAAAAAAAAAAAAAAAAJIAtsqzDanN/pfsy4PIl7lWN41wyfzx+6/clVYgAgAAAQ2SV2bYnhhwrxS07ICtzLFfEm7eGOi7+bOQA0gAADAAAAAAAAAG+136MACWmt016EXQJ31A0YrF06STqSUU2lfq9jfKSSvLRJNt8lzPNVcUsRSxSbuvnlG6s1FL5WvVfUzbqPq8bx/1t38j0oK7KMZx06XEnFyjpfzSW5YjG7jlzcX553EABpySQSQAZlSm4yUo6NGIA9Rha6qRUl57rkzcUGUYngnwvaf2kX1zKpAAEXPNY+vx1JPyTsuyLzMa3BTk1u9F3Z5xlggAFQAAAAgCQAAOvDYCU9X8keq1Zvy/BLSc1+le7LEg0UcFThtFSfOWrOhabaEAbUlPRt3dkzxuf427hOUW1xcLUF4INazfNnsjz2Oyvhk/llKDu04eT80zFl2+nxcsJlvJ5nEYqU6c6dOSkpJcN9JafhaKWOYqm6asm6k4U3H8qlLVvpZNll/FOHhwcdNSoVKV2pyqKOj5rzv1PndfHSlKLlw3hfRuylrd3bOl4/bt6TxeLC4WyalfRKeLkpuVF3fC1dq9uVvRG+vnc6Mb1J3kt7pWl0SS1PM5Fn8qnySiuL8KpQ4peiRZuXFU4XTm9FJyqU5U7Qv4ldO730XI5zGzLVfJzcGGNvvOnrssxXxqUKvDw8Sbt2drnUYUaShGMY7RSSMzp1/Hn87LlfX4kggkMAAAJ8tz02CrccIy87WffzPMlrkVbWUP6l7kVcgi4IKrO56xj3k/YqGd+ZyvUl0sjgZUCACgAAAAAHTl9Djnr4Y6vv5I5i4yylanfzld/sB1gMgyqUAABW/xBmX8rh51kuKStGKe3E3ZX6edixKj+K8t/msLKlZv5qc7RerUZXa+lyW67dOH1/TH3+PkGb5tVxE38StOtdvTZPktNEjbUyRUadH4lO9SupxqXlZK0m0010cT0tfA0b8XDFJQSpRUeH5eb6lzLKpYvhlwOEKKm1da1JOKtb+0zee2f5j0+fm4Y4444zWLy1LJYU5KVmm18SLTcox567r3LzK3JSUJNzhJ+GT4433Uknp6o7cDi4KMVUpVaagpRk50pJavRXtYywFJXk46wUpcOlhOTLL7O353kc/thZlHeADq/EAAAAAA6sBPhqQfVJ9mcyNkCD0+vIHB/P9gQVuLlecv1SOaRnUd2zWzQhgMAAAAAAAv6KtGK5RX+CgPQUXeEesUKMwyAZUBJAAAAV8clw6m5/Du7uSu24pt3dlsiwirKy0S26AkkmvjVyuX1D1WuvfUpMbFKpJLRX2LtlLjn/9J90ajF25wAUAAAAAEmyBqMosDquDn4gAkjWzorwtJrk2aGBAAAAAAAABcZbU4qaXnG6fsU51ZdiOCdn4ZWi+j8mQXCJIJIqASQAJIAAkACJO129lqeenK7b5tstM0r2jwLeW/SNyqZUAAUAAAACAklIxRsggHCDbwgDdmMbVJLrf6o4WWedQtNP80beqKxkECxJBQAAAAkCCDIhgWeAxl7QnvtF8+h3nnTsw2YSjZSXHH6SX7kVbkGqliqc/DJX5NqMvob7EGIJMKlSMfFJR7tL/ANLoZGnE4lU1rq34VzOavmS2pq//ACa09EVtSTbbbbb3bGhNSo5Nybu3uYgFQAAAAAAABKNlM1o3YaHFOEeckB1fBkC6tHkgTY484pcVJtLWLv6bMoT1VSKaafmrHmK1Phk4vydhCtYAKAAAIAAAEACAFwFjONSS2lJdpNGEbvwpvsmzasNUf+nL6AYutN7zm/65GHU3fylT/bl9jXKnJbxku8WBiAmEABJAAAAAAAAAEosMlpXm5PaK+7K49BlVDgpq+8vmfsQdtugJBFCnzrD7VF2l7MuDCrTUk4vZoDygNmIouE3F+T06o1mkAAAAAAmEHJ2inJ9FdnVhMDKesrxj932LWjSjBWikl/n1IK6jlcnb4kuHpGzf18jtp4OnHaCb5u8mb7gbUuAAABAGFShCXijF+mv1RyVsrj+CTi+UtV9TvAFDXoThpKNuu8X2ZqR6Jq6s9V5pq6ODFZcnrT0f5fL0CKywJas7NWa0ZFgAAKABIG/AYf4lRLyWsu3I9LFHHleF+HDXxS1fTkjtMqAAAAAOHM8H8SN4+KO3Vcjz/TrZ9z1pU5rgb3qQ3/EvdF2KhgEFRJY4DA3+eotPKPuzVl+F43xS8KenVluQAARUAEoCASAIAAEggASLkADnxeEVTVaT58+j/cppxabTVmtz0JyY/C8a4or5o/dFRUAAoFllGD4n8SXhXhXN8znwGDdWWukVu+fQ9FCCSSSslol0IMgARQAAAAAIaJAFPmWXbzprvH3RV0qblJRW7f0PVs5ng48TmlaVrdHrv3LtNMKcFFJLZaGQaIIqSAAAAAAAAAAJIAAAAAAjKwFNmVDhlxLwy1XR+ZGBwUqj5RW759i5nhVUVprS97HTCKSslZLZLYuxFGkoJRirJGYBAAAAAAAAAAAAAAYyinuap0mttTeAOQWOmUEzW6PJgaiDY4PkY2AxJRNiAIBIsBBJNiVHkBiEjYqb7GyNNIDTGDZuhTt1ZmAAAAAAAAAAAAAAAAAAAAAAAAAINcgAMGYgAQSgAM4G5EgAAAAAAAAAAAAAAAAD/9k="
+        alt=" image" height="100">
+    <p><b> Baraa Alaa Yousef Mousa</b></p>
+    <p><b>Location:</b> Gaza - Palestine</p>
+    <p><a href="braa.alaa17@gmail.com">Email </a>
+    </p>
+    <p><a href="tel:+970568398666">phone number</a></p>
+
+
+    <hr>
+
+    <h3>Technical Skills</h3>
+    <ul>
+        <li>HTML & CSS (Basic Web Development)</li>
+        <li>Assembly Language (EMU8086)</li>
+        <li>Basic Python</li>
+        <li>Problem Solving</li>
+        <li>Data Structures</li>
+    </ul>
+
+    <h3>Academic Skills</h3>
+    <ul>
+        <li>Logical Thinking</li>
+        <li>Analytical Skills</li>
+        <li>Mathematical Skills</li>
+        <li>Attention to Detail</li>
+    </ul>
+
+    <h3>Soft Skills</h3>
+    <ul>
+        <li>Teamwork</li>
+        <li>Time Management</li>
+        <li>Communication</li>
+        <li>Self-learning</li>
+        <li>Adaptability</li>
+    </ul>
+
+    <h3>Projects</h3>
+    <ol>
+
+        <li>Built a beginner-level robot and programmed it using basic embedded concepts.</li>
+        <li>Assembly Language projects using EMU8086 (such as finding the largest number in an array and simple
+            calculator programs).</li>
+        <li>Simple web pages using HTML as part of university assignments.</li>
+        <li>Data entry and organization tasks during volunteer work.</li>
+
+    </ol>
+
+    <hr>
+
+    <h3>Education</h3>
+
+    <table border="1">
+        <tr>
+            <th>University</th>
+            <th>Major</th>
+            <th>Year</th>
+            <th>Academic Level</th>
+        </tr>
+
+        <tr>
+            <td>Al-Aqsa University</td>
+            <td>Smart Systems and Computer Engineering</td>
+            <td>2026</td>
+            <td>Third Year</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h3>Links</h3>
+    <p>
+        <a target="_blank" href="https://github.com/Baraa-Mousa">GitHub</a><br>
+
+    </p>
+
+</body>
+
+</html>
